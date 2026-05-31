@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>EconoVida · Insignias</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#ececec}
+.pagina{width:210mm;min-height:297mm;margin:20px auto;background:white;padding:12mm 14mm;display:flex;flex-direction:column;gap:10px}
+
+/* CABECERA */
+.cab{background:linear-gradient(135deg,#C4501A,#F26522);border-radius:10px;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;color:white}
+.cab-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:18px}
+.cab-logo span{color:rgba(255,255,255,.45)}
+.cab-right{text-align:right;font-size:10px;opacity:.85;line-height:1.6}
+
+/* INTRO */
+.intro{background:#FEE8DC;border-left:4px solid #F26522;border-radius:0 8px 8px 0;padding:8px 14px;font-size:11px;line-height:1.7;color:#444}
+.intro strong{color:#C4501A}
+
+/* GRID INSIGNIAS */
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+
+/* INSIGNIA */
+.insignia{border-radius:12px;overflow:hidden;border:2px solid;display:flex;flex-direction:column}
+.ins-top{padding:16px 12px 12px;text-align:center;position:relative}
+.ins-emoji{font-size:44px;display:block;margin-bottom:6px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.2))}
+.ins-nombre{font-family:'Syne',sans-serif;font-weight:800;font-size:12px;color:white;line-height:1.3;margin-bottom:2px}
+.ins-mision{font-size:9px;color:rgba(255,255,255,.75);font-weight:700;text-transform:uppercase;letter-spacing:.6px}
+.ins-bottom{padding:8px 12px;font-size:10px;line-height:1.5;flex:1}
+.ins-criterio{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
+.ins-campo{border-bottom:1px solid rgba(0,0,0,.1);height:16px;margin-bottom:4px}
+
+/* COLORES */
+.i1{border-color:#E65100}.i1 .ins-top{background:linear-gradient(135deg,#C4501A,#F26522)}.i1 .ins-bottom{background:#FFF3E0}.i1 .ins-criterio{color:#E65100}
+.i2{border-color:#1A5276}.i2 .ins-top{background:linear-gradient(135deg,#1A5276,#2980B9)}.i2 .ins-bottom{background:#EBF5FB}.i2 .ins-criterio{color:#1A5276}
+.i3{border-color:#1A7A4A}.i3 .ins-top{background:linear-gradient(135deg,#1A7A4A,#27AE60)}.i3 .ins-bottom{background:#F0FFF4}.i3 .ins-criterio{color:#1A7A4A}
+.i4{border-color:#6C3483}.i4 .ins-top{background:linear-gradient(135deg,#6C3483,#9B59B6)}.i4 .ins-bottom{background:#F5EEF8}.i4 .ins-criterio{color:#6C3483}
+.i5{border-color:#7D6608}.i5 .ins-top{background:linear-gradient(135deg,#7D6608,#D4AC0D)}.i5 .ins-bottom{background:#FEFDE7}.i5 .ins-criterio{color:#7D6608}
+
+/* INSIGNIA CAMPEÓN — ocupa toda la fila */
+.insignia-campeon{border-radius:12px;overflow:hidden;border:3px solid #F26522;grid-column:span 3}
+.camp-top{background:linear-gradient(135deg,#C4501A,#F26522,#D4AC0D);padding:16px 24px;display:flex;align-items:center;gap:20px}
+.camp-emoji{font-size:54px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
+.camp-info{color:white}
+.camp-titulo{font-family:'Syne',sans-serif;font-weight:800;font-size:18px;margin-bottom:2px}
+.camp-sub{font-size:11px;opacity:.8}
+.camp-bottom{background:#FEF9E7;padding:10px 24px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.camp-campo{display:flex;flex-direction:column;gap:3px}
+.camp-label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#7D6608}
+.camp-linea{border-bottom:1.5px solid #D4AC0D;height:20px}
+
+/* NOTA */
+.nota-pie{background:#f9f9f9;border-radius:8px;padding:8px 14px;font-size:9px;color:#888;line-height:1.6;border:1px solid #eee;margin-top:4px}
+.nota-pie strong{color:#F26522}
+
+/* PIE */
+.pie{text-align:center;font-size:8px;color:#bbb;padding-top:6px;border-top:1px solid #eee;margin-top:auto}
+
+@media print{
+  body{background:white}
+  .pagina{margin:0;padding:8mm 10mm;min-height:unset}
+  @page{size:A4;margin:0}
+}
+</style>
+</head>
+<body>
+<div class="pagina">
+
+  <div class="cab">
+    <div>
+      <div style="display:flex;align-items:center;gap:10px"><div style="background:rgba(255,255,255,.15);border-radius:8px;padding:4px 10px;font-family:Syne,sans-serif;font-weight:800;font-size:22px;color:white;letter-spacing:-1px">Econo<span style="color:rgba(255,255,255,.45)">Vida</span></div><div style="font-size:9px;color:rgba(255,255,255,.6);line-height:1.4">Proyecto gamificado<br>3.º ESO</div></div>
+      <div style="font-size:10px;color:rgba(255,255,255,.7);margin-top:2px">Insignias de reconocimiento · Sesión 12</div>
+    </div>
+    <div class="cab-right">
+      Taller de Emprendimiento y Finanzas Personales · 3.º ESO<br>
+      IES Miguel Hernández · Ocaña (Toledo)
+    </div>
+  </div>
+
+  <div class="intro">
+    <strong>Instrucciones:</strong> Imprime esta hoja, recorta cada insignia y entrégala al equipo correspondiente durante la ceremonia de cierre. Todos los equipos reciben una insignia de misión. La insignia de Campeón EconoVida se entrega al equipo con mayor puntuación acumulada en el ranking.
+  </div>
+
+  <div class="grid">
+
+    <!-- INSIGNIA 1 — GESTORES DEL PRESUPUESTO -->
+    <div class="insignia i1">
+      <div class="ins-top">
+        <span class="ins-emoji">💰</span>
+        <div class="ins-nombre">Gestores del Presupuesto</div>
+        <div class="ins-mision">Misión 1 · El imprevisto</div>
+      </div>
+      <div class="ins-bottom">
+        <div class="ins-criterio">Entregada a</div>
+        <div class="ins-campo"></div>
+        <div class="ins-criterio">Por haber demostrado</div>
+        <div style="font-size:10px;color:#666;line-height:1.5">Capacidad para gestionar un imprevisto económico real con criterio y justificación fundamentada.</div>
+      </div>
+    </div>
+
+    <!-- INSIGNIA 2 — DEFENSORES DEL CONSUMIDOR -->
+    <div class="insignia i2">
+      <div class="ins-top">
+        <span class="ins-emoji">⚖️</span>
+        <div class="ins-nombre">Defensores del Consumidor</div>
+        <div class="ins-mision">Misión 2 · Reclamación de consumo</div>
+      </div>
+      <div class="ins-bottom">
+        <div class="ins-criterio">Entregada a</div>
+        <div class="ins-campo"></div>
+        <div class="ins-criterio">Por haber demostrado</div>
+        <div style="font-size:10px;color:#666;line-height:1.5">Conocimiento del marco legal del consumidor y capacidad de redactar una reclamación formal sólida.</div>
+      </div>
+    </div>
+
+    <!-- INSIGNIA 3 — DETECTIVES DEL MARKETING -->
+    <div class="insignia i3">
+      <div class="ins-top">
+        <span class="ins-emoji">🔍</span>
+        <div class="ins-nombre">Detectives del Marketing</div>
+        <div class="ins-mision">Misión 3 · Evaluamos una oferta</div>
+      </div>
+      <div class="ins-bottom">
+        <div class="ins-criterio">Entregada a</div>
+        <div class="ins-campo"></div>
+        <div class="ins-criterio">Por haber demostrado</div>
+        <div style="font-size:10px;color:#666;line-height:1.5">Análisis crítico de una oferta real detectando técnicas de marketing y evaluando su valor económico.</div>
+      </div>
+    </div>
+
+    <!-- INSIGNIA 4 — CIUDADANOS ODS -->
+    <div class="insignia i4">
+      <div class="ins-top">
+        <span class="ins-emoji">🌍</span>
+        <div class="ins-nombre">Ciudadanos ODS</div>
+        <div class="ins-mision">Sesión 9 · Debate consumo responsable</div>
+      </div>
+      <div class="ins-bottom">
+        <div class="ins-criterio">Entregada a</div>
+        <div class="ins-campo"></div>
+        <div class="ins-criterio">Por haber demostrado</div>
+        <div style="font-size:10px;color:#666;line-height:1.5">Capacidad de argumentar sobre consumo responsable y conectar decisiones cotidianas con los ODS de la Agenda 2030.</div>
+      </div>
+    </div>
+
+    <!-- INSIGNIA 5 — PLANIFICADORES RESPONSABLES -->
+    <div class="insignia i5">
+      <div class="ins-top">
+        <span class="ins-emoji">📋</span>
+        <div class="ins-nombre">Planificadores Responsables</div>
+        <div class="ins-mision">Misión Final · Plan de consumo</div>
+      </div>
+      <div class="ins-bottom">
+        <div class="ins-criterio">Entregada a</div>
+        <div class="ins-campo"></div>
+        <div class="ins-criterio">Por haber demostrado</div>
+        <div style="font-size:10px;color:#666;line-height:1.5">Capacidad de elaborar y defender un plan de consumo responsable integrando todos los contenidos del proyecto.</div>
+      </div>
+    </div>
+
+    <!-- ESPACIO VACÍO para que la fila quede de 3 -->
+    <div></div>
+
+  </div>
+
+  <!-- INSIGNIA CAMPEÓN -->
+  <div class="insignia-campeon">
+    <div class="camp-top">
+      <div class="camp-emoji">🏆</div>
+      <div class="camp-info">
+        <div class="camp-titulo">Campeón EconoVida</div>
+        <div class="camp-sub">Máxima puntuación acumulada en el ranking · Todas las misiones</div>
+      </div>
+    </div>
+    <div class="camp-bottom">
+      <div class="camp-campo"><div class="camp-label">Equipo ganador</div><div class="camp-linea"></div></div>
+      <div class="camp-campo"><div class="camp-label">Familia ficticia</div><div class="camp-linea"></div></div>
+      <div class="camp-campo"><div class="camp-label">Puntuación total / 120 pts</div><div class="camp-linea"></div></div>
+    </div>
+  </div>
+
+  <div class="nota-pie">
+    <strong>Nota para el docente:</strong> Las cinco insignias de misión se entregan a todos los equipos independientemente de su posición en el ranking. La insignia de Campeón EconoVida se otorga al equipo con mayor puntuación acumulada (máximo 120 puntos: Misión 1 + Misión 2 + Misión 3 + Debate ODS + Kahoot + Misión Final). En caso de empate, el docente decide el criterio de desempate o entrega la insignia a los dos equipos empatados.
+  </div>
+
+  <div class="pie">EconoVida · Sesión 12 · Insignias de reconocimiento · IES Miguel Hernández · Ocaña (Toledo) · TFM — Cristina Gualda García · VIU 2025/26</div>
+</div>
+</body>
+</html>
